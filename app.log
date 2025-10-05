@@ -1,0 +1,9 @@
+nohup: ignoring input
+✅ Connected to Neo4j at neo4j://127.0.0.1:7687
+🚀 Initializing MIT Statistics course data...
+✅ MIT Statistics course created with 9 concepts
+🌟 Starting Neo4j Learning Platform...
+ * Serving Flask app 'app'
+ * Debug mode: on
+Address already in use
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.
